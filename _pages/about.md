@@ -29,7 +29,7 @@ latest_posts:
   scrollable: true
   limit: 3
 ---
-
+<link rel="stylesheet" href="/assets/css/custom-profile.css">
 I am currently exploring computational approaches to cross-lingual access for Asian cultural heritage texts. My work focuses on Japanese art and literary materials—especially ukiyo-e metadata—and on building Japanese–Chinese resources to examine retrieval and semantic alignment across languages.
 
 I am interested in domain-adaptive multilingual representations, low-resource named entity recognition and entity linking, and multimodal connections between textual metadata and visual records. More broadly, I am exploring what these methods can contribute to cultural heritage research while remaining attentive to historical language, cultural context, and curatorial interpretation.
