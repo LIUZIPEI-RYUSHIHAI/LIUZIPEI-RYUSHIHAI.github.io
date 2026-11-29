@@ -47,7 +47,7 @@
     content: "";
     position: absolute;
     top: 0;
-    right: 0;
+    right: 20px;
     width: 46px;
     height: 82px;
     background-image: url("../img/ritsumeikan-logo.svg");
