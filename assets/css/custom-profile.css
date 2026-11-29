@@ -1,7 +1,19 @@
 @media screen and (max-width: 575.98px) {
+  .profile {
+    display: flex !important;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 16px;
+    width: 100% !important;
+    float: none !important;
+    margin: 0 0 20px !important;
+  }
+
   .profile figure {
-    max-width: 160px;
-    margin: 0 auto 16px;
+    flex: 0 0 110px;
+    width: 110px;
+    max-width: 110px;
+    margin: 0 !important;
   }
 
   .profile img {
@@ -11,6 +23,16 @@
   }
 
   .profile .more-info {
-    text-align: center;
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 !important;
+  }
+
+  .profile .more-info p {
+    margin: 0 0 4px;
   }
 }
