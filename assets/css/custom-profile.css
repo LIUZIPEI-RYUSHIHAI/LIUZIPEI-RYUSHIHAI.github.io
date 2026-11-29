@@ -1,0 +1,16 @@
+@media screen and (max-width: 575.98px) {
+  .profile figure {
+    max-width: 160px;
+    margin: 0 auto 16px;
+  }
+
+  .profile img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .profile .more-info {
+    text-align: center;
+  }
+}
