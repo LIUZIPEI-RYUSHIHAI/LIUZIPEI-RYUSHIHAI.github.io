@@ -1,18 +1,19 @@
 @media screen and (max-width: 575.98px) {
-  .profile {
-    display: flex !important;
-    flex-direction: row-reverse;
+  .profile.float-right {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 100px !important;
+    gap: 12px;
     align-items: center;
-    gap: 16px;
     width: 100% !important;
     float: none !important;
     margin: 0 0 20px !important;
   }
 
-  .profile figure {
-    flex: 0 0 110px;
-    width: 110px;
-    max-width: 110px;
+  .profile > figure {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100px !important;
+    max-width: 100px !important;
     margin: 0 !important;
   }
 
@@ -22,10 +23,12 @@
     height: auto;
   }
 
-  .profile .more-info {
-    flex: 1;
+  .profile > .more-info {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100% !important;
     min-width: 0;
-    text-align: left;
+    text-align: left !important;
     font-family: inherit;
     font-size: 13px;
     line-height: 1.5;
