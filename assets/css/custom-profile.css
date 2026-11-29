@@ -39,3 +39,26 @@
     margin: 0 0 4px;
   }
 }
+@media screen and (max-width: 575.98px) {
+  .post-header {
+    position: relative;
+  }
+
+  .post-header::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 48px;
+    height: 88px;
+    background-image: url("../img/ritsumeikan-logo.svg");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: contain;
+    pointer-events: none;
+  }
+
+  .post-header .post-title {
+    padding-right: 60px;
+  }
+}
