@@ -32,26 +32,26 @@ latest_posts:
 ---
 
 <style>
-@media screen and (max-width: 575.98px) {
-  .profile {
-    width: 100% !important;
-    float: none !important;
-    margin: 0 auto 20px !important;
-  }
+  @media screen and (max-width: 575.98px) {
+    .profile {
+      width: 100% !important;
+      float: none !important;
+      margin: 0 auto 20px !important;
+    }
 
-  .profile img {
-    display: block;
-    width: 45% !important;
-    max-width: 180px !important;
-    height: auto !important;
-    margin: 0 auto;
-  }
+    .profile img {
+      display: block;
+      width: 45% !important;
+      max-width: 180px !important;
+      height: auto !important;
+      margin: 0 auto;
+    }
 
-  .profile .more-info {
-    text-align: center;
-    margin-top: 15px;
+    .profile .more-info {
+      text-align: center;
+      margin-top: 15px;
+    }
   }
-}
 </style>
 
 I am currently exploring computational approaches to cross-lingual access for Asian cultural heritage texts. My work focuses on Japanese art and literary materials—especially ukiyo-e metadata—and on building Japanese–Chinese resources to examine retrieval and semantic alignment across languages.
