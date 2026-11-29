@@ -46,18 +46,18 @@
   .post-header::after {
     content: "";
     position: absolute;
-    top: -10px;
+    top: 0;
     right: 0;
-    width: 85px;
-    height: 85px;
+    width: 46px;
+    height: 82px;
     background-image: url("../img/ritsumeikan-logo.svg");
     background-repeat: no-repeat;
-    background-position: 50% 80%;
-    background-size: 500%;
+    background-position: -279px -507px;
+    background-size: 672px 950px;
     pointer-events: none;
   }
 
   .post-header .post-title {
-    padding-right: 90px;
+    padding-right: 60px;
   }
 }
