@@ -38,8 +38,7 @@
   .profile .more-info p {
     margin: 0 0 4px;
   }
-}
-@media screen and (max-width: 575.98px) {
+
   .post-header {
     position: relative;
   }
@@ -47,18 +46,18 @@
   .post-header::after {
     content: "";
     position: absolute;
-    top: 0;
+    top: -10px;
     right: 0;
-    width: 65px;
-    height: 120px;
+    width: 85px;
+    height: 85px;
     background-image: url("../img/ritsumeikan-logo.svg");
     background-repeat: no-repeat;
-    background-position: center;
-    background-size: 1000%;
+    background-position: 50% 80%;
+    background-size: 500%;
     pointer-events: none;
   }
 
   .post-header .post-title {
-    padding-right: 60px;
+    padding-right: 90px;
   }
 }
